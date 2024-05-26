@@ -1,6 +1,6 @@
 # Collaborators
 
-## Meet Team **team name here**
+## Meet Team ChewHakkas
 
 
 ### Alex C
