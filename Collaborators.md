@@ -10,7 +10,7 @@ My first Hackathon this is! I am currently doing PP2 of the fullstack course at 
 <img src="https://ca.slack-edge.com/T0L30B202-U06CN3UD83Y-153a49c6b5e7-512" height="200" />
 
 
-[GitHub](https://github.com/alexrobincrabbe)
+[LinkedIn](https://www.linkedin.com/in/alex-crabbe-9473732a2/) | [GitHub](https://github.com/alexrobincrabbe)
 
 
 ### Daniel Higginson
